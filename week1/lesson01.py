@@ -1,0 +1,7 @@
+print("=" * 20)
+print(" AMIN'S CALCULATOR")
+print("=" * 20)
+print(12 * 12)
+print(100 / 4)
+print(50 - 8)
+print("=" * 20)

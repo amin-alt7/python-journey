@@ -9,11 +9,11 @@ if prices:
     cheapest = prices[0]
     expensive = 0
     total = 0
-    for i in prices:
-        total += i
-        if i < cheapest:
-            cheapest = i
-        if i > 10:
+    for price in prices:
+        total += price
+        if price < cheapest:
+            cheapest = price
+        if price > 10:
             expensive += 1
 
     print(f"Items: {len(prices)}")
